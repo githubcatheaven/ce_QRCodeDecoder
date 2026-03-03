@@ -1,0 +1,71 @@
+/* ── Toast ─────────────────────────────────────────────── */
+
+.qr-decoder-toast {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  z-index: 2147483647;
+  max-width: 420px;
+  padding: 14px 22px;
+  border-radius: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #fff;
+  word-break: break-all;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+.qr-toast-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.qr-toast-success {
+  background: #1a9a5a;
+}
+
+.qr-toast-error {
+  background: #d93025;
+}
+
+/* ── Selection Overlay ────────────────────────────────── */
+
+#qr-select-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 2147483646;
+  background: rgba(0, 0, 0, 0.3);
+  cursor: crosshair;
+}
+
+#qr-select-hint {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  pointer-events: none;
+  user-select: none;
+}
+
+#qr-select-box {
+  position: fixed;
+  display: none;
+  border: 2px solid #4fc3f7;
+  background: rgba(79, 195, 247, 0.15);
+  border-radius: 3px;
+  pointer-events: none;
+}
