@@ -23,7 +23,7 @@ A crosshair overlay appears. Drag to select the area containing the QR code. The
 
 ### From Chrome Web Store
 
-*(Coming soon)*
+https://chromewebstore.google.com/detail/qr-code-decoder/nbegdebncjbeognpehhjaaafnhcmppmh?authuser=0&hl=zh-CN
 
 ### Manual Install (Developer Mode)
 
